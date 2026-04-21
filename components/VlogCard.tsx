@@ -1,50 +1,66 @@
 "use client";
 
+import Link from "next/link";
+
 type VlogCardProps = {
+  id: number;
   title: string;
   image: string;
   creator: string;
   views: string;
+  time: string;
 };
 
 export default function VlogCard({
+  id,
   title,
   image,
   creator,
   views,
+  time,
 }: VlogCardProps) {
   return (
-    <div className="w-64 flex-shrink-0 cursor-pointer group">
+    <Link href={`/watch/${id}`}>
+      <div className="cursor-pointer group">
 
-      {/* Thumbnail */}
-      <div className="relative rounded-lg overflow-hidden">
-        <img
-          src={image}
-          className="w-130 h-45 object-cover group-hover:scale-105 transition duration-300"
-        />
+        {/* THUMBNAIL */}
+        <div className="relative rounded-xl overflow-hidden">
+          <img
+            src={image}
+            alt={title}
+            className="w-full h-[200px] object-cover group-hover:scale-105 transition duration-300"
+          />
 
-        {/* Duration */}
-        <span className="absolute bottom-2 right-2 bg-black/80 text-xs px-1 rounded">
-          12:45
-        </span>
-      </div>
+          {/* DURATION */}
+          <span className="absolute bottom-2 right-2 bg-black/80 text-xs px-1.5 py-0.5 rounded">
+            12:45
+          </span>
+        </div>
 
-      {/* Info */}
-      <div className="mt-2 flex gap-2">
+        {/* INFO */}
+        <div className="mt-3 flex gap-3">
 
-        {/* Avatar */}
-        <div className="w-8 h-8 bg-gray-500 rounded-full"></div>
+          {/* AVATAR */}
+          <div className="w-9 h-9 bg-gray-500 rounded-full flex-shrink-0" />
 
-        <div>
-          <p className="text-sm font-medium text-white line-clamp-2">
-            {title}
-          </p>
-          <p className="text-xs text-gray-400">
-            {creator} • {views} views
-          </p>
+          {/* TEXT */}
+          <div>
+            <p className="text-sm font-medium text-white line-clamp-2">
+              {title}
+            </p>
+
+            <p className="text-xs text-gray-400 mt-1">
+              {creator}
+            </p>
+
+            <p className="text-xs text-gray-400">
+              {views} • {time}
+            </p>
+          </div>
+
         </div>
 
       </div>
-    </div>
+    </Link>
   );
 }

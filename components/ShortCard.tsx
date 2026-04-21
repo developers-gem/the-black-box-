@@ -1,23 +1,31 @@
-type ShortCardProps = {
+import Link from "next/link";
+
+type Props = {
   title: string;
   image: string;
+  views: string;
+  index: number; // ✅ REQUIRED
 };
 
-export default function ShortCard({ title, image }: ShortCardProps) {
+export default function ShortCard({ title, image, views, index }: Props) {
   return (
-    <div className="w-60 h-100 flex-shrink-0 relative rounded-lg overflow-hidden cursor-pointer group">
+    <Link href={`/shorts/${index}`}>
+      <div className="w-[160px] flex-shrink-0 cursor-pointer">
 
-      <img
-        src={image}
-        alt={title}
-        className="w-full h-full object-cover group-hover:scale-105 transition duration-300"
-      />
+        <div className="relative rounded-xl overflow-hidden">
+          <video
+            src={image}
+            className="w-full h-[280px] object-cover"
+            muted
+          />
+        </div>
 
-      {/* Overlay */}
-      {/* <div className="absolute bottom-0 left-0 w-full p-2 bg-gradient-to-t from-black to-transparent">
-        <p className="text-xs text-white line-clamp-2">{title}</p>
-      </div> */}
+        <div className="mt-2 px-1">
+          <p className="text-sm line-clamp-2">{title}</p>
+          <p className="text-xs text-gray-400">{views}</p>
+        </div>
 
-    </div>
+      </div>
+    </Link>
   );
 }

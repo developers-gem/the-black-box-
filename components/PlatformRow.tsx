@@ -11,6 +11,7 @@ const platforms = [
   { name: "Apple TV+", logo: "/logos/Apple TV+.jpg" },
   { name: "Peacock", logo: "/logos/Peacock.png" },
   { name: "Paramount+", logo: "/logos/paramount.png" },
+  
 ];
 
 export default function PlatformRow() {

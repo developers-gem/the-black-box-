@@ -1,9 +1,7 @@
 import Banner from "@/components/Banner";
-import Footer from "@/components/Footer";
 import LayoutWrapper from "@/components/LayoutWrapper";
 import LiveRow from "@/components/LiveRow";
 import MusicRow from "@/components/MusicRow";
-import Navbar from "@/components/Navbar";
 import PlatformRow from "@/components/PlatformRow";
 import Row from "@/components/Row";
 import ShortsRow from "@/components/ShortsRow";
@@ -19,7 +17,7 @@ export default function Home() {
       <div className="pt-20 px-6">
         <Row title="Trending Now" />
         <ShortsRow />
-        <Row title="Recommended For You" />
+        {/* <Row title="Recommended For You" /> */}
         {/* <Row title="Popular Shorts" /> */}
         <VlogRow />
         <MusicRow />
