@@ -51,8 +51,15 @@ export default function VlogRow() {
 
       <div className="flex gap-6 px-6 overflow-x-auto scrollbar-hide">
         {vlogs.map((vlog, i) => (
-          <VlogCard key={i} {...vlog} />
-        ))}
+<VlogCard
+  key={i}
+  id={i} // ✅ generate id
+  image={vlog.image}
+  title={vlog.title}
+  creator={vlog.creator}
+  views={vlog.views}
+  time="2 days ago" // fallback
+/>        ))}
       </div>
 
     </div>
