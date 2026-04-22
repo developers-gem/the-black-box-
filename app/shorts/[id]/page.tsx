@@ -4,9 +4,9 @@ import LayoutWrapper from "@/components/LayoutWrapper";
 import { useParams, useRouter } from "next/navigation";
 
 const shorts = [
-  "/videos/video-1.mp4",
+  "/videos/video-3.mp4",
   "/videos/video-2.mp4",
-  "/videos/video-1.mp4",
+  "/videos/video-3.mp4",
   "/videos/video-2.mp4",
 ];
 
