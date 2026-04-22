@@ -7,13 +7,13 @@ type MovieCardProps = {
 
 export default function MovieCard({ image, title }: MovieCardProps) {
   return (
-    <div className="w-[180px] flex-shrink-0 cursor-pointer group">
+    <div className="w-[250px] flex-shrink-0 cursor-pointer group">
 
       <div className="relative rounded-lg overflow-hidden">
         <img
           src={image}
           alt={title}
-          className="w-full h-[260px] object-cover group-hover:scale-110 transition duration-300"
+          className="w-full h-[360px] object-cover group-hover:scale-110 transition duration-300"
         />
 
         {/* Overlay */}

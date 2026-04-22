@@ -18,7 +18,7 @@ export default function ShortsModal({ shorts, startIndex, onClose }: Props) {
       {/* CLOSE BUTTON */}
       <button
         onClick={onClose}
-        className="absolute top-5 right-5 text-white"
+        className="absolute top-25 right-5 text-white"
       >
         <X size={28} />
       </button>
