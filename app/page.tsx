@@ -12,7 +12,6 @@ export default function Home() {
     <div className="">
       <LayoutWrapper>
       <Banner />
-      <PlatformRow />
       <LiveRow />
       <div className="pt-20 px-6">
         <Row title="Trending Now" />
@@ -21,7 +20,8 @@ export default function Home() {
         {/* <Row title="Popular Shorts" /> */}
         <VlogRow />
         <MusicRow />
-        
+              <PlatformRow />
+
       </div>
       </LayoutWrapper>
     </div>

@@ -15,7 +15,7 @@ export default function ShortCard({ title, image, views, index }: Props) {
         <div className="relative rounded-xl overflow-hidden">
           <video
             src={image}
-            className="w-full h-[280px] object-cover"
+            className="w-full h-[300px] object-cover"
             muted
           />
         </div>

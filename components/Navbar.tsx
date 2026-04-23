@@ -9,9 +9,12 @@ export default function Navbar() {
       <div className="flex items-center gap-4">
         <Menu size={22} className="cursor-pointer" />
 
-        <h1 className="text-red-600 font-bold text-xl tracking-wide">
-          BlackbOX
-        </h1>
+      <span className="font-bold text-red-600">
+  The Black Box
+</span>{" "}
+<span className="italic text-gray-400 text-sm hidden md:inline">
+  Live Streaming Network
+</span>
       </div>
 
       {/* CENTER */}

@@ -1,45 +1,97 @@
+"use client";
+
+import { useEffect, useState } from "react";
+
+const slides = [
+  {
+    title: "Watch Movies & Live Shows",
+    description:
+      "Experience blockbuster movies, live TV, and premium video streaming.",
+    image: "/images/banner.avif",
+    tag: "🎬 Movies",
+  },
+  {
+    title: "Discover Creator Content",
+    description:
+      "Explore vlogs, podcasts, and personal content from creators worldwide.",
+    image: "/images/vlog-1.jpg",
+    tag: "🎥 Creators",
+  },
+  {
+    title: "Stream Music Anytime",
+    description:
+      "Enjoy global hits, curated playlists, and live music streaming.",
+    image: "/images/music-image-2.jpg",
+    tag: "🎵 Music",
+  },
+];
+
 export default function Banner() {
+  const [current, setCurrent] = useState(0);
+
+  // 🔄 Auto slide
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setCurrent((prev) => (prev + 1) % slides.length);
+    }, 4000);
+
+    return () => clearInterval(interval);
+  }, []);
+
+  const slide = slides[current];
+
   return (
-<div className="relative h-[75vh] w-full max-w-7xl mx-auto rounded-xl overflow-hidden">    
-  
-    {/* Background Image */}
+    <div className="relative h-[75vh] w-full max-w-7xl mx-auto rounded-xl overflow-hidden">
+
+      {/* IMAGE */}
       <img
-        src="/images/banner.avif" 
-        className="w-full h-full object-cover"
+        src={slide.image}
+        className="w-full h-full object-cover transition duration-700"
       />
 
-      {/* DARK OVERLAY (Left fade) */}
-      <div className="absolute inset-0 bg-gradient-to-r from-black via-black/10 to-transparent" />
-
-      {/* TOP FADE (Netflix style) */}
-      <div className="absolute top-0 left-0 w-full h-32 bg-gradient-to-b from-black to-transparent" />
-
-      {/* BOTTOM FADE */}
-      <div className="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#0B0B0F] to-transparent" />
+      {/* OVERLAYS */}
+      <div className="absolute inset-0 bg-gradient-to-r from-black via-black/20 to-transparent" />
+      <div className="absolute top-0 w-full h-32 bg-gradient-to-b from-black to-transparent" />
+      <div className="absolute bottom-0 w-full h-40 bg-gradient-to-t from-[#0B0B0F] to-transparent" />
 
       {/* CONTENT */}
       <div className="absolute bottom-24 left-10 max-w-xl">
 
+        {/* CATEGORY TAG */}
+        <span className="text-sm text-red-500 font-semibold mb-2 block">
+          {slide.tag}
+        </span>
+
         <h1 className="text-5xl font-extrabold mb-4 leading-tight">
-          Featured Movie Title
+          {slide.title}
         </h1>
 
         <p className="text-gray-300 mb-6 text-lg">
-          A gripping cinematic experience filled with action, drama and powerful storytelling.
+          {slide.description}
         </p>
 
         {/* BUTTONS */}
         <div className="flex gap-4">
-
-          <button className="bg-white text-black px-6 py-2 rounded-md font-semibold hover:bg-gray-200 flex items-center gap-2">
-            ▶ Play
+          <button className="bg-white text-black px-6 py-2 rounded-md font-semibold hover:bg-gray-200">
+            ▶ Explore
           </button>
 
-          <button className="bg-gray-700/80 px-6 py-2 rounded-md hover:bg-gray-600 flex items-center gap-2">
-            + My List
+          <button className="bg-gray-700/80 px-6 py-2 rounded-md hover:bg-gray-600">
+            Learn More
           </button>
-
         </div>
+      </div>
+
+      {/* DOTS */}
+      <div className="absolute bottom-6 left-1/2 -translate-x-1/2 flex gap-2">
+        {slides.map((_, i) => (
+          <div
+            key={i}
+            className={`w-2 h-2 rounded-full ${
+              i === current ? "bg-white" : "bg-gray-500"
+            }`}
+          />
+        ))}
       </div>
 
     </div>

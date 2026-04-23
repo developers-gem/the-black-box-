@@ -14,10 +14,9 @@ const movies = [
   "/images/movie-1.jpg",
   "/images/movie-4.webp",
   "/images/movie-3.jpg",
-  "/images/movie-7.webp",
-  "/images/movie-8.webp",
-  "/images/movie-9.webp",
-  "/images/movie-10.webp",
+  "/images/movie-2.jpg",
+  "/images/movie-1.jpg",
+  "/images/movie-3.jpg",
 ];
 
 export default function Row({ title }: RowProps) {
