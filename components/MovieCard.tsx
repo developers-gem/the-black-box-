@@ -28,3 +28,4 @@ export default function MovieCard({ image, title }: MovieCardProps) {
     </div>
   );
 }
+

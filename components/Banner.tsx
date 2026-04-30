@@ -37,6 +37,9 @@ export default function Banner() {
 
     return () => clearInterval(interval);
   }, []);
+  
+    
+
 
   const slide = slides[current];
 

@@ -4,15 +4,15 @@ import { Search, Bell, Menu, Mic } from "lucide-react";
 
 export default function Navbar() {
   return (
-    <div className="fixed top-0 w-full z-50 bg-[#0B0B0F] border-b border-white/10 px-4 md:px-6 py-2 flex items-center justify-between">
+    <div className="fixed top-0 w-full z-50 bg-[#0B0B0F] border-b border-white/10 px-4 md:px-7 py-4 flex items-center justify-between">
       {/* LEFT */}
       <div className="flex items-center gap-4">
         <Menu size={22} className="cursor-pointer" />
 
-      <span className="font-bold text-red-600">
+      <span className="font-bold text-[26px] text-red-600">
   The Black Box
 </span>{" "}
-<span className="italic text-gray-400 text-sm hidden md:inline">
+<span className="italic text-red-600 text-[26px] hidden md:inline">
   Live Streaming Network
 </span>
       </div>
