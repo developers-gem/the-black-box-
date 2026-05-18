@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef } from "react";
+import { useRef, useEffect } from "react";
 import Card from "./Card";
 
 type RowProps = {
@@ -25,6 +25,7 @@ export default function Row({ title }: RowProps) {
   const scroll = (direction: "left" | "right") => {
     if (rowRef.current) {
       const scrollAmount = 400;
+
       rowRef.current.scrollBy({
         left: direction === "left" ? -scrollAmount : scrollAmount,
         behavior: "smooth",
@@ -32,10 +33,37 @@ export default function Row({ title }: RowProps) {
     }
   };
 
+  /* AUTO SLIDE */
+  useEffect(() => {
+    const interval = setInterval(() => {
+      if (rowRef.current) {
+        const container = rowRef.current;
+
+        // Reset to beginning when end reached
+        if (
+          container.scrollLeft + container.clientWidth >=
+          container.scrollWidth - 10
+        ) {
+          container.scrollTo({
+            left: 0,
+            behavior: "smooth",
+          });
+        } else {
+          container.scrollBy({
+            left: 320,
+            behavior: "smooth",
+          });
+        }
+      }
+    }, 3000);
+
+    return () => clearInterval(interval);
+  }, []);
+
   return (
     <div className="max-w-7xl mx-auto mb-12 relative group">
 
-      {/* Title */}
+      {/* TITLE */}
       <h2 className="text-2xl font-semibold mb-4 px-6">
         {title}
       </h2>
@@ -56,12 +84,12 @@ export default function Row({ title }: RowProps) {
         ▶
       </button>
 
-      {/* SCROLL ROW */}
+      {/* CAROUSEL */}
       <div
         ref={rowRef}
         className="flex overflow-x-auto overflow-y-hidden gap-6 px-6 scrollbar-hide scroll-smooth"
       >
-        {movies.map((img, i) => (
+        {[...movies, ...movies].map((img, i) => (
           <Card
             key={i}
             title={`Movie ${i + 1}`}

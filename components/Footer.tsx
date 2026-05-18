@@ -30,7 +30,18 @@ export default function Footer() {
           <p className="hover:text-white cursor-pointer">Privacy Policy</p>
 
         </div>
+{/* CONTACT INFO */}
+<div className="mb-6 text-sm space-y-2">
 
+  <p className="hover:text-white transition">
+    📧 Email: blackboxlivestreamingnetwork@gmail.com
+  </p>
+
+  <p className="hover:text-white transition">
+    📞 Phone:  +1 (480) (306-6800)
+  </p>
+
+</div>
         {/* Bottom */}
         <div className="flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
 

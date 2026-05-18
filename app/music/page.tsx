@@ -9,25 +9,25 @@ const tracks = [
     title: "Blinding Lights",
     artist: "The Weeknd",
     src: "/music/song-1.mp3",
-    image: "/images/music-image-1.jpg",
+    image: "/images/poster-4.jpg",
   },
   {
     title: "Levitating",
     artist: "Dua Lipa",
     src: "/music/song-2.mp3",
-    image: "/images/music-image-1.jpg",
+    image: "/images/poster-1.jpg",
   },
   {
     title: "Stay",
     artist: "The Kid LAROI",
     src: "/music/song-2.mp3",
-    image: "/images/music-3.jpg",
+    image: "/images/poster-2.jpg",
   },
   {
     title: "As It Was",
     artist: "Harry Styles",
     src: "/music/song-2.mp3",
-    image: "/images/music-4.jpg",
+    image: "/images/poster-5.jpg",
   },
 ];
 
@@ -42,7 +42,7 @@ export default function MusicPage() {
         <div className="flex flex-col md:flex-row items-center gap-6 mb-10">
 
           <img
-            src="/images/music-hero.jpg"
+            src="/images/poster-2.jpg"
             className="w-40 h-40 md:w-52 md:h-52 rounded-lg object-cover shadow-lg"
           />
 
@@ -50,7 +50,7 @@ export default function MusicPage() {
             <p className="text-sm text-gray-400">Playlist</p>
 
             <h1 className="text-4xl md:text-5xl font-bold mt-2">
-              Your Daily Mix
+              The Daily Music Mix
             </h1>
 
             <p className="text-gray-400 mt-3">

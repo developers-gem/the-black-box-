@@ -90,8 +90,8 @@ export default function ContactPage() {
             </p>
 
             <div className="space-y-3 text-gray-300">
-              <p>📧 Email: support@blackbox.com</p>
-              <p>📞 Phone: +1 XXXXXXX</p>
+              <p>📧 Email:  blackboxlivestreamingnetwork@gmail.com</p>
+              <p>📞 Phone: +1 (480) (306-6800)</p>
               <p>🌐 Website: www.blackbox.com</p>
             </div>
           </div>
