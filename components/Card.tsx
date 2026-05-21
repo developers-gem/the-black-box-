@@ -21,7 +21,7 @@ export default function Card({ title, image, duration, index }: CardProps) {
                 <img
                     src={image}
                     alt={title}
-                    className="w-full h-72 object-cover rounded-lg group-hover:scale-105 transition duration-300"
+                    className=" w-full h-[200px] object-cover rounded-lg group-hover:scale-105 transition duration-300"
                 />
             </div>
 

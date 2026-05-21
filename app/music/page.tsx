@@ -39,35 +39,56 @@ export default function MusicPage() {
       <div className="min-h-screen bg-[#0B0B0F] text-white px-6 pt-6 pb-24">
 
         {/* 🎧 HERO */}
-        <div className="flex flex-col md:flex-row items-center gap-6 mb-10">
+       {/* 🎧 HERO */}
+<div className="relative flex flex-col md:flex-row items-center gap-6 mb-10 overflow-hidden">
 
-          <img
-            src="/images/poster-2.jpg"
-            className="w-40 h-40 md:w-52 md:h-52 rounded-lg object-cover shadow-lg"
-          />
+  {/* LADY IMAGE */}
+ {/* <img
+  src="/images/music-image-1.jpg"
+  alt="lady"
+  className="
+    absolute
+    right-20
+    top-1/2
+    -translate-y-1/2
+    w-28 md:w-36
+    opacity-30
+    rounded-lg
+    pointer-events-none
+    z-0
+  "
+/> */}
 
-          <div>
-            <p className="text-sm text-gray-400">Playlist</p>
+  {/* LEFT POSTER */}
+  <img
+    src="/images/poster-2.jpg"
+    className="relative z-10 w-40 h-40 md:w-52 md:h-52 rounded-lg object-cover shadow-lg"
+  />
 
-            <h1 className="text-4xl md:text-5xl font-bold mt-2">
-              The Daily Music Mix
-            </h1>
+  {/* CONTENT */}
+  <div className="relative z-10">
 
-            <p className="text-gray-400 mt-3">
-              A mix of trending global hits and curated vibes
-            </p>
+  <div className="flex items-center gap-4">
+    
+    <h1 className="text-4xl md:text-5xl font-bold mt-2">
+      The Daily Music Mix
+    </h1>
 
-            {/* PLAY FIRST TRACK */}
-           <button
-  onClick={() => play(tracks[0], tracks, 0)}
-  className="mt-5 bg-green-500 hover:bg-green-400 text-black px-6 py-3 rounded-full flex items-center gap-2 font-semibold transition"
->
-  <Play size={20} fill="black" />
-  Play
-</button>
-          </div>
+    <img
+      src="/images/music-image-1.jpg"
+      alt="lady"
+      className="w-16 md:w-24 opacity-60 rounded-md"
+    />
 
-        </div>
+  </div>
+
+  <p className="text-gray-400 mt-3">
+    A mix of trending global hits and curated vibes
+  </p>
+
+</div>
+
+</div>
 
         {/* 🎵 GRID */}
         <h2 className="text-xl font-semibold mb-6">

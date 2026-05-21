@@ -24,7 +24,7 @@ export default function LiveCard({
         <img
           src={image}
           alt={title}
-          className="w-full h-40 object-cover group-hover:scale-105 transition duration-300"
+          className="w-full h-[200px] object-cover group-hover:scale-105 transition duration-300"
         />
 
         {/* LIVE Badge */}

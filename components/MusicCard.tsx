@@ -8,13 +8,13 @@ type MusicCardProps = {
 
 export default function MusicCard({ title, image, artist }: MusicCardProps) {
   return (
-    <div className="w-40 flex-shrink-0 cursor-pointer group">
+    <div className=" w-[220px]  flex-shrink-0 cursor-pointer group">
 
       <div className="relative rounded-lg overflow-hidden bg-[#141414]">
 
         <img
           src={image}
-          className="w-full h-40 object-cover"
+        className="w-full h-[200px] object-cover group-hover:scale-105 transition duration-300"
         />
 
         {/* Play Button */}

@@ -81,9 +81,19 @@ export default function MusicRow() {
     <div className="w-full mb-12 relative group">
 
       {/* TITLE */}
-      <h2 className="text-2xl font-semibold mb-4 px-6">
+      <div className="flex items-center gap-4">
+    
+   <h2 className="text-2xl font-semibold mb-4 px-1">
         🎵 The Daily Music Mix
       </h2>
+
+    <img
+      src="/images/music-image-1.jpg"
+      alt="lady"
+      className="w-10 md:w-10 opacity-60 rounded-md mb-2"
+    />
+
+  </div>
 
       {/* LEFT BUTTON */}
       <button
