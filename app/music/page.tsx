@@ -32,7 +32,7 @@ const tracks = [
 ];
 
 export default function MusicPage() {
-  const { play } = usePlayer(); // ✅ connect player
+  const { play } = usePlayer(); 
 
   return (
     <LayoutWrapper>
