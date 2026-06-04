@@ -40,54 +40,44 @@ export default function MusicPage() {
 
         {/* 🎧 HERO */}
        {/* 🎧 HERO */}
-<div className="relative flex flex-col md:flex-row items-center gap-6 mb-10 overflow-hidden">
+{/* 🎧 HERO BANNER */}
+<div className="bg-gradient-to-r from-[#151520] to-[#1f1f2b] rounded-2xl p-8 mb-10">
 
-  {/* LADY IMAGE */}
- {/* <img
-  src="/images/music-image-1.jpg"
-  alt="lady"
-  className="
-    absolute
-    right-20
-    top-1/2
-    -translate-y-1/2
-    w-28 md:w-36
-    opacity-30
-    rounded-lg
-    pointer-events-none
-    z-0
-  "
-/> */}
+  <div className="flex flex-col md:flex-row items-center gap-6">
 
-  {/* LEFT POSTER */}
-  <img
-    src="/images/poster-2.jpg"
-    className="relative z-10 w-40 h-40 md:w-52 md:h-52 rounded-lg object-cover shadow-lg"
-  />
+    {/* LEFT POSTER */}
+    <img
+      src="/images/poster-2.jpg"
+      alt="playlist"
+      className="w-40 h-40 md:w-52 md:h-52 rounded-lg object-cover shadow-lg"
+    />
 
-  {/* CONTENT */}
-  <div className="relative z-10">
+    {/* CONTENT */}
+    <div className="flex-1">
 
-  <div className="flex items-center gap-4">
-    
-    <h1 className="text-4xl md:text-5xl font-bold mt-2">
-      The Daily Music Mix
-    </h1>
+      {/* NEW PAGE NAME */}
+      <h2 className="text-4xl md:text-5xl font-bold text-purple-400 mb-2">
+        SOUND CLOUD
+      </h2>
 
+      {/* EXISTING MONIKER */}
+      <h1 className="text-3xl md:text-4xl font-bold">
+        The Daily Music Mix
+      </h1>
+
+      <p className="text-gray-400 mt-3">
+        A mix of trending global hits and curated vibes
+      </p>
+    </div>
+
+    {/* RIGHT IMAGE */}
     <img
       src="/images/music-image-1.jpg"
-      alt="lady"
-      className="w-16 md:w-24 opacity-60 rounded-md"
+      alt="artist"
+      className="hidden md:block w-28 md:w-36 opacity-70 rounded-lg"
     />
 
   </div>
-
-  <p className="text-gray-400 mt-3">
-    A mix of trending global hits and curated vibes
-  </p>
-
-</div>
-
 </div>
 
         {/* 🎵 GRID */}

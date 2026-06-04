@@ -16,6 +16,7 @@ type PlayerContextType = {
   toggle: () => void;
   next: () => void;
   prev: () => void;
+  closePlayer: () => void;
 };
 
 const PlayerContext = createContext<PlayerContextType | null>(null);
@@ -26,15 +27,14 @@ export const PlayerProvider = ({ children }: any) => {
   const [playlist, setPlaylist] = useState<Track[]>([]);
   const [index, setIndex] = useState(0);
 
-  // 🔥 FIXED PLAY FUNCTION
   const play = (track: Track, list?: Track[], i?: number) => {
-    // 👉 If same track clicked → toggle play/pause
+    // Same track → toggle
     if (current?.src === track.src) {
       setIsPlaying((prev) => !prev);
       return;
     }
 
-    // 👉 New track selected
+    // New track
     setCurrent(track);
     setIsPlaying(true);
 
@@ -66,9 +66,22 @@ export const PlayerProvider = ({ children }: any) => {
     setIsPlaying(true);
   };
 
+  const closePlayer = () => {
+    setCurrent(null);
+    setIsPlaying(false);
+  };
+
   return (
     <PlayerContext.Provider
-      value={{ current, isPlaying, play, toggle, next, prev }}
+      value={{
+        current,
+        isPlaying,
+        play,
+        toggle,
+        next,
+        prev,
+        closePlayer,
+      }}
     >
       {children}
     </PlayerContext.Provider>
@@ -77,6 +90,10 @@ export const PlayerProvider = ({ children }: any) => {
 
 export const usePlayer = () => {
   const ctx = useContext(PlayerContext);
-  if (!ctx) throw new Error("Player not found");
+
+  if (!ctx) {
+    throw new Error("Player not found");
+  }
+
   return ctx;
 };

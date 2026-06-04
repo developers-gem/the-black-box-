@@ -10,7 +10,7 @@ export default function LayoutWrapper({ children }: { children: React.ReactNode 
       <Sidebar />
 
       {/* MAIN CONTENT */}
-      <main className="ml-[80px] pt-20 px-6">
+      <main className="ml-[80px] pt-4 px-6">
         {children}
       </main>
 

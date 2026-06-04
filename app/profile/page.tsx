@@ -45,9 +45,33 @@ export default function ProfilePage() {
   return (
     <div className="min-h-screen bg-[#0B0B0F] text-white">
       <LayoutWrapper>
-        <div className="max-w-7xl mx-auto px-4 md:px-6 py-8 space-y-10">
+        <div className="max-w-7xl mx-auto px-4 md:px-6  space-y-10">
 
           {/* PROFILE HEADER */}
+          {/* LINK-UP BANNER */}
+<div className="bg-gradient-to-r from-[#151520] to-[#1f1f2b] rounded-2xl p-8 mb-8">
+  <div className="flex items-center justify-between">
+
+    {/* LEFT SIDE - MONIKER */}
+    <div>
+      <p className="text-sm uppercase tracking-[4px] text-gray-400">
+        YOU
+      </p>
+
+      <h1 className="text-4xl md:text-5xl font-bold mt-2">
+        John Doe
+      </h1>
+    </div>
+
+    {/* RIGHT SIDE - LINK-UP */}
+    <div>
+      <h2 className="text-4xl md:text-5xl font-bold text-cyan-400">
+        LINK-UP
+      </h2>
+    </div>
+
+  </div>
+</div>
           <div className="flex flex-col md:flex-row md:items-center gap-6">
             <img
               src="/images/movie-5.jpg"
@@ -56,7 +80,6 @@ export default function ProfilePage() {
             />
 
             <div className="flex-1">
-              <h1 className="text-3xl font-bold">John Doe</h1>
               <p className="text-gray-400 mt-1">john@email.com</p>
 
               <div className="flex gap-3 mt-4 flex-wrap">
