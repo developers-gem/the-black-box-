@@ -198,15 +198,15 @@ export default function Navbar() {
                 {/* MENU */}
                 <div className="py-2">
 
-                 {profileItems.map(({ label, icon: Icon }) => (
-  <button
-    key={label}
-    className="w-full flex items-center gap-4 px-5 py-4 hover:bg-[#333] transition"
-  >
-    <Icon size={20} />
-    <span>{label}</span>
-  </button>
-))}
+                  {profileItems.map(({ label, icon: Icon }) => (
+                    <button
+                      key={label}
+                      className="w-full flex items-center gap-4 px-5 py-4 hover:bg-[#333] transition"
+                    >
+                      <Icon size={20} />
+                      <span>{label}</span>
+                    </button>
+                  ))}
 
                 </div>
               </div>
