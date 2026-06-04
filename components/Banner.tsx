@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 
 const slides = [
   {
@@ -74,15 +75,22 @@ export default function Banner() {
         </p>
 
         {/* BUTTONS */}
-        <div className="flex gap-4">
-          <button className="bg-white text-black px-6 py-2 rounded-md font-semibold hover:bg-gray-200">
-            ▶ Explore
-          </button>
+       {/* BUTTONS */}
+<div className="flex gap-4">
 
-          <button className="bg-gray-700/80 px-6 py-2 rounded-md hover:bg-gray-600">
-            Learn More
-          </button>
-        </div>
+  <Link href="/music">
+    <button className="bg-white text-black px-6 py-2 rounded-md font-semibold hover:bg-gray-200 transition">
+      ▶ Explore
+    </button>
+  </Link>
+
+  <Link href="/about">
+    <button className="bg-gray-700/80 px-6 py-2 rounded-md hover:bg-gray-600 transition">
+      Learn More
+    </button>
+  </Link>
+
+</div>
       </div>
 
       {/* DOTS */}
