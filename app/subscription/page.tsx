@@ -11,7 +11,7 @@ const plans = [
       "Most videos ad-free",
       "Background plays most videos",
       "Download most videos",
-      "Ad-free YouTube Music",
+      "Ad-free Black Box Music",
       "Premium Lite benefits available on most non-music content, excluding Shorts",
       "Ads may appear when you search or browse",
     ],
