@@ -59,7 +59,7 @@ export default function SubscriptionPage() {
         {plan.subtitle}
       </p>
 
-      <ul className="mt-6 space-y-3 text-sm text-gray-200">
+      <ul className="mt-6 space-y-3 text-sm text-gray-200 flex-1">
         {plan.features.map((feature) => (
           <li key={feature} className="flex gap-2">
             <span className="text-green-400">✓</span>
