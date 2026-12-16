@@ -48,7 +48,7 @@ export default function Footer() {
           <p>© 2026 StreamX. All rights reserved.</p>
 
           <p className="mt-2 md:mt-0">
-            Built with ❤️ By Gem Web Services
+            Built with ❤️ By ANI WEB SERVICES
           </p>
 
         </div>
