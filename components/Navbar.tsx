@@ -244,7 +244,7 @@ export default function Navbar() {
         <div className="p-5 space-y-4">
           <div>
             <p className="text-gray-400 text-sm">Email</p>
-            <p>info@theblackbox.com</p>
+            <p>blackboxstreamingnetwork@gmail.com</p>
           </div>
 
           <div>
