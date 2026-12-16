@@ -34,7 +34,7 @@ export default function Footer() {
 <div className="mb-6 text-sm space-y-2">
 
   <p className="hover:text-white transition">
-    📧 Email: blackboxlivestreamingnetwork@gmail.com
+    📧 Email: blackboxstreamingnetwork@gmail.com
   </p>
 
   <p className="hover:text-white transition">
